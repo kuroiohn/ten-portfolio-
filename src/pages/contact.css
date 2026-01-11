@@ -1,0 +1,85 @@
+/* PAGE */
+.contact-page {
+  min-height: 100vh;
+}
+
+/* CONTENT */
+.contact-content {
+  padding: 40px;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* TITLE */
+.contact-title {
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+
+/* DESCRIPTION */
+.contact-description {
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin-bottom: 60px;
+}
+
+/* GRID */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+/* CARD */
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ICONS */
+.contact-icon {
+  font-size: 36px;
+  color: #111;
+  flex-shrink: 0;
+}
+
+/* Brand colors */
+.contact-icon.linkedin {
+  color: #0a66c2;
+}
+
+.contact-icon.facebook {
+  color: #1877f2;
+}
+
+/* TEXT */
+.contact-card h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.contact-card a,
+.contact-card p {
+  font-size: 16px;
+  color: #111;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .contact-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

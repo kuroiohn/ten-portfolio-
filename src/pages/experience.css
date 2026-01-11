@@ -1,0 +1,95 @@
+/* PAGE */
+.exp-page {
+  min-height: 100vh;
+}
+
+/* CONTENT */
+.exp-content {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* BACK */
+.exp-back {
+  text-decoration: none;
+  color: #111;
+  font-size: 16px;
+}
+
+/* TITLE */
+.exp-title {
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
+  font-size: 64px;
+  margin-top: 40px;
+}
+
+/* GRID */
+.exp-grid {
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+/* COLUMN */
+.exp-column {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-left: 50px;
+}
+
+/* CARD */
+.exp-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+/* LOGO */
+.exp-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+/* TEXT */
+.exp-card h3 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.exp-company {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.exp-meta {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-top: 4px;
+}
+
+/* SUB ROLE */
+.exp-subrole {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.exp-subrole span {
+  font-weight: normal;
+  opacity: 0.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .exp-grid {
+    grid-template-columns: 1fr;
+  }
+}

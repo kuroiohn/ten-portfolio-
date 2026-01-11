@@ -1,0 +1,120 @@
+/* ==============================
+   MAIN CALENDAR
+================================ */
+
+.big-calendar {
+  width: 100%;
+  padding: 40px;
+  transform: scale(0.6);
+}
+
+/* ==============================
+   HEADER ROW
+================================ */
+
+.calendar-header-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-header-cell {
+  padding: 16px;
+  text-align: center;
+  font-weight: 600;
+  border: 1px solid #ddd;
+  background: #f8f9ff;
+}
+
+.calendar-header-cell.red {
+  color: #d40000;
+}
+
+.calendar-header-cell.blue {
+  color: #0060ff;
+}
+
+/* ==============================
+   GRID
+================================ */
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-auto-rows: 140px;
+  overflow: visible;
+}
+
+.calendar-grid {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.calendar-cell {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  padding: 10px;
+  position: relative;
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 14px;
+  transition: box-shadow 0.35s ease, background 0.35s ease;
+  overflow: visible;
+}
+
+.calendar-cell:hover .calendar-image {
+  transform: scale(1.6);
+  height: 250px;
+  width: 250px;
+  z-index: 20;
+}
+
+/* ==============================
+   IMAGE IN DAY
+================================ */
+
+.calendar-image {
+  position: absolute;
+  inset: 8px;
+
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+
+  object-fit: cover;
+  border-radius: 14px;
+  cursor: pointer;
+
+  z-index: 1;
+
+  transform: scale(1);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s ease;
+}
+
+.day-number {
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: -0.09em;
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.calendar-cell.sun .day-number {
+  color: #d40000;
+}
+
+.calendar-cell.sat .day-number {
+  color: #0060ff;
+}
